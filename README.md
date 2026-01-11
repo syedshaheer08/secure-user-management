@@ -132,8 +132,7 @@ Email verification
 
 Deployment to cloud (Render / Railway)
 
-🧑‍💻 Author
----
-SYED SHAHEER S
+**🧑‍💻 Author**
+**SYED SHAHEER S**
 Cyber Security Student | Aspiring Developer
-------
+
