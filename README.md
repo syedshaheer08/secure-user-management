@@ -2,7 +2,7 @@
 
 A secure, cyber-dark themed Role Based Access Control (RBAC) web application built using Flask and SQLite.
 This project demonstrates real-world authentication, authorization, and admin-level user management.
-
+------
 🚀 Features
 
 🔑 User Registration & Login
