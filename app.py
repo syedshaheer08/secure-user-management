@@ -41,7 +41,7 @@ def register():
         username = request.form["username"]
         email = request.form["email"]
         password = generate_password_hash(request.form["password"])
-        role = "admin"
+        role = "user"
 
         db = get_db()
         cursor = db.cursor()
@@ -108,3 +108,4 @@ def logout():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
